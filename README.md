@@ -54,4 +54,4 @@ idz_fill.sql выполняет `TRUNCATE ... RESTART IDENTITY CASCADE`, поэ�
 
 ## ER-диаграмма
 
-![ER-диаграмма базы данных](DB_idz/er_diagram_newest.png)
+![ER-диаграмма базы данных](er_diagram.png)
