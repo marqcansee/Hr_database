@@ -26,6 +26,7 @@
 | idz_triggers.sql | Создание триггерных функций и триггеров |
 | idz_functions.sql | Создание функции `find_valid_applications` |
 | idz_fill.sql | Тестовые данные |
+| database.sql | Логический бэкап базы |
 
 ## Запуск
 
