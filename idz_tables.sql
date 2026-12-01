@@ -25,8 +25,8 @@ create table main.vacancies (
     vacancy_exp SMALLINT NOT NULL CHECK (vacancy_exp >= 0),
     vacancy_salary_from INT NOT NULL CHECK ( vacancy_salary_from >= 0 ),
     vacancy_is_open BOOLEAN NOT NULL DEFAULT true,
-    CHECK ( (vacancy_format = 'remote')  = (vacancy_city is null)),
-    UNIQUE not null distinct (company_id,vacancy_name,vacancy_city, vacancy_format)
+    CHECK ( vacancy_city is NULL or (vacancy_format <> 'remote') ),
+    UNIQUE (company_id,vacancy_name,vacancy_city, vacancy_format)
 );
 
 
